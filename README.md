@@ -16,6 +16,7 @@ A sci-fi survival RPG set a century after The Way sealed the orbital elevators. 
 | [grudges.grudge-studio.com](https://grudges.grudge-studio.com) | **Canonical** — Lore Weaver, marketing, game launcher |
 | [survival.grudge-studio.com](https://survival.grudge-studio.com) | Legacy alias → **301** → grudges |
 | [grudges.grudge-studio.com/arpg-game/](https://grudges.grudge-studio.com/arpg-game/) | Playable game client |
+| [spawn.co/@survival/grudges](https://www.spawn.co/@survival/grudges) | Grudges on Spawn: a parallel multiplayer world, linked from the home page (**Play on Spawn**). Not a second save: see [`docs/SPAWN_CONNECTION.md`](docs/SPAWN_CONNECTION.md) |
 | [grudges.grudge-studio.com/lore.html](https://grudges.grudge-studio.com/lore.html) | Lore SSOT — five factions, surface atlas, tools hub (`artifacts/website/lore.html`, **not** arpg-game) |
 | [grudges.grudge-studio.com/stats-guide.html](https://grudges.grudge-studio.com/stats-guide.html) | 8 Nexus attributes, 37 derived stats, perk tiers |
 | [grudges.grudge-studio.com/main-panel](https://grudges.grudge-studio.com/main-panel) | Main Panel preview — stats allocate + voxel-era equipment (mirrors in-game C hub) |
